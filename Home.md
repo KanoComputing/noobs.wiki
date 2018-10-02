@@ -1,4 +1,6 @@
-## Welcome to the KanoComputing/noobs wiki!
+Welcome to the KanoComputing/noobs wiki!
 
-This page outlines how Raspberry Pi's NOOBS is used on Kano OS.
+This wiki outlines how Raspberry Pi's NOOBS is used on Kano OS.
+
+ * [User flow]()
 
